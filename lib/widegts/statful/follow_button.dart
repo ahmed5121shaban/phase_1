@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class FollowButton extends StatefulWidget {
-  const new({super.key});
+  const FollowButton({super.key});
 
   @override
   State<FollowButton> createState() => _FollowButtonState();
